@@ -2,7 +2,7 @@
 
 > 12 项工作原则各列出两个实践观察例。案例分为真实设计应用/经典视觉示例与信息图/界面设计中的可复用场景；部分为情境示例，并非已核验的独立作品。分析重点不是仅贴标签，而是说明该组织线索如何改变感知、何时有用、何时可能误导。12 项列表为本库的工作性集合，学界与设计资料的分项数和理论层级不完全一致。
 
-## 1. 邻近律 Proximity
+## G01 邻近律 Proximity
 
 ### G-01a｜同组图表 + 图例就近放置
 - **情境**：信息图里每个小图下紧贴标题、数值和解释；图与图之间留更大的空隙。
@@ -16,7 +16,7 @@
 - **应用**：短列表分组、目录索引、卡片字段。
 - **风险**：仅靠间距区分不够时，加入标题、边界或色彩辅助。
 
-## 2. 相似律 Similarity
+## G02 相似律 Similarity
 
 ### G-02a｜同类数据点用同一颜色/形状
 - **情境**：散点图中同一类别使用相同点形/色，不同类别另编码。
@@ -30,7 +30,7 @@
 - **应用**：图标系统、信息卡、图例。
 - **风险**：为统一风格过度简化会削弱对象识别。
 
-## 3. 闭合律 Closure
+## G08 闭合律 Closure
 
 ### G-08a｜WWF 熊猫标志
 - **来源**：[Interaction Design Foundation Gestalt guide](https://ixdf.org/literature/topics/gestalt-principles?ep=ug0)
@@ -44,7 +44,7 @@
 - **应用**：图形文字、简化符号、遮挡式标志。
 - **风险**：缩小、低对比或线条过少时，识别速度下降。
 
-## 4. 连续律 Continuity / Good Continuation
+## G03 良好连续律 Good Continuation
 
 ### G-03a｜折线图的视线追踪
 - **情境**：连续连接的数据点形成一条趋势线；即使与辅助线/标记交叉，视线仍沿原趋势延续。
@@ -58,7 +58,7 @@
 - **应用**：地理线路、时间轴、Sankey/流向、阅读导线。
 - **风险**：路径交叉时连续性会使错误线路被读成同一条；交叉点需区分。
 
-## 5. 图底关系 Figure–Ground
+## G11 图底关系 Figure–Ground
 
 ### G-11a｜Rubin Vase（鲁宾花瓶/双人侧脸）
 - **来源**：[Figma Gestalt principles](https://www.figma.com/resource-library/gestalt-principles/)
@@ -72,7 +72,7 @@
 - **应用**：图像信息图、标题叠图、海报。
 - **风险**：遮罩/文字对比不足或遮挡照片关键信息，都会降低可读性。
 
-## 6. 共同命运律 Common Fate
+## G04 共同命运律 Common Fate
 
 ### G-04a｜动画流程中的同步移动节点
 - **情境**：流程图里一组节点沿同方向移动或同时高亮，另一组静止。
@@ -86,7 +86,7 @@
 - **应用**：风场、航线、物流、迁移流。
 - **风险**：方向/数量/速度的编码需要明确；粒子密度不能被误当精确流量。
 
-## 7. 对称与秩序 Symmetry & Order
+## G09 对称律 Symmetry
 
 ### G-09a｜Target 标志
 - **来源**：[Figma Gestalt principles](https://www.figma.com/resource-library/gestalt-principles/)
@@ -100,7 +100,7 @@
 - **应用**：编目型信息图、统计小 multiples、图标表。
 - **风险**：过度规整使所有内容权重相同；可用有限破格突出主项。
 
-## 8. 共同区域律 Common Region
+## G05 共同区域律 Common Region
 
 ### G-05a｜卡片/面板式信息分区
 - **来源**：[Interaction Design Foundation Gestalt guide](https://ixdf.org/literature/topics/gestalt-principles?ep=ug0)
@@ -114,7 +114,7 @@
 - **应用**：比较模块、分区图表、章节分组。
 - **风险**：背景色区域边界与数据色彩冲突；不要让分组背景被误读为量值编码。
 
-## 9. 简洁/良好形态 Prägnanz
+## G12 良好形态原则 Prägnanz
 
 ### G-12a｜奥运五环
 - **来源**：[Figma Gestalt principles](https://www.figma.com/resource-library/gestalt-principles/)
@@ -145,7 +145,7 @@
 - [Johns Hopkins Library—Effective Data Visualizations](https://dataservices.library.jhu.edu/wp-content/uploads/sites/41/2024/03/DesigningEffectiveDataVisualizations.pdf)
 
 
-## 10. 连接律 Connectedness
+## G06 连接律 Connectedness
 
 ### G-06a｜散点图中连接同一对象的观测点
 - **情境**：同一对象在多个时间点的观测值以线连接。
@@ -159,7 +159,7 @@
 - **应用**：流程图、系统架构、关系图。
 - **风险**：装饰线、引导线与真实关系线必须区分；错误连接会误导信息结构。
 
-## 11. 同步律 Synchrony
+## G07 同步律 Synchrony
 
 ### G-07a｜交互图表中的同步高亮
 - **情境**：鼠标/选择操作使多个视图中对应的数据点同时高亮。
@@ -173,7 +173,7 @@
 - **应用**：动态流程、事件演示、交互状态提示。
 - **风险**：静态截图无法单独证明同步关系；需观察实际动效或交互过程。
 
-## 12. 平行律 Parallelism
+## G10 平行律 Parallelism
 
 ### G-10a｜并行泳道流程图
 - **情境**：多个主体/任务分别置于平行泳道中，方向和节点排列保持一致。
