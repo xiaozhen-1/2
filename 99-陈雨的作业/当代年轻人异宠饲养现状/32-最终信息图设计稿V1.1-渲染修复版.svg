@@ -124,90 +124,90 @@
 <text x="72" y="3033" class="muted" >独立假设情景示例｜人工设定值，不来自18/19号SIM CSV，也不来自真实问卷</text>
 <text x="72" y="3078" class="h3" >饲养动机｜假设 n=42</text>
 <text x="72" y="3110" class="muted" >多选题；同一对象可选择多项</text>
-<text x="72" y="3154" class="label" >好奇与探索,28</text>
+<text x="72" y="3154" class="label" >好奇与探索</text>
 <rect x="372" y="3134" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3134" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3154" class="value" >undefined人</text>
-<text x="72" y="3203" class="label" >观赏与审美,24</text>
+<rect x="372" y="3134" width="470.00" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3154" class="value" >28人</text>
+<text x="72" y="3203" class="label" >观赏与审美</text>
 <rect x="372" y="3183" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3183" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3203" class="value" >undefined人</text>
-<text x="72" y="3252" class="label" >陪伴与情感连接,20</text>
+<rect x="372" y="3183" width="402.86" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3203" class="value" >24人</text>
+<text x="72" y="3252" class="label" >陪伴与情感连接</text>
 <rect x="372" y="3232" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3232" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3252" class="value" >undefined人</text>
-<text x="72" y="3301" class="label" >观察行为习性,18</text>
+<rect x="372" y="3232" width="335.71" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3252" class="value" >20人</text>
+<text x="72" y="3301" class="label" >观察行为习性</text>
 <rect x="372" y="3281" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3281" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3301" class="value" >undefined人</text>
-<text x="72" y="3350" class="label" >朋友/社群影响,11</text>
+<rect x="372" y="3281" width="302.14" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3301" class="value" >18人</text>
+<text x="72" y="3350" class="label" >朋友/社群影响</text>
 <rect x="372" y="3330" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3330" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3350" class="value" >undefined人</text>
-<text x="72" y="3399" class="label" >救助或保护,8</text>
+<rect x="372" y="3330" width="184.64" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3350" class="value" >11人</text>
+<text x="72" y="3399" class="label" >救助或保护</text>
 <rect x="372" y="3379" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3379" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3399" class="value" >undefined人</text>
+<rect x="372" y="3379" width="134.29" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3399" class="value" >8人</text>
 <text x="72" y="3487" class="h3" >饲养困难｜假设 n=42</text>
 <text x="72" y="3519" class="muted" >多选题；选择率不可相加为100%</text>
-<text x="72" y="3563" class="label" >专业医疗资源难寻找,29</text>
+<text x="72" y="3563" class="label" >专业医疗资源难寻找</text>
 <rect x="372" y="3543" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3543" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3563" class="value" >undefined人</text>
-<text x="72" y="3612" class="label" >系统照护知识不足,25</text>
+<rect x="372" y="3543" width="470.00" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3563" class="value" >29人</text>
+<text x="72" y="3612" class="label" >系统照护知识不足</text>
 <rect x="372" y="3592" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3592" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3612" class="value" >undefined人</text>
-<text x="72" y="3661" class="label" >设备与日常成本,22</text>
+<rect x="372" y="3592" width="405.17" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3612" class="value" >25人</text>
+<text x="72" y="3661" class="label" >设备与日常成本</text>
 <rect x="372" y="3641" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3641" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3661" class="value" >undefined人</text>
-<text x="72" y="3710" class="label" >环境与空间受限,18</text>
+<rect x="372" y="3641" width="356.55" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3661" class="value" >22人</text>
+<text x="72" y="3710" class="label" >环境与空间受限</text>
 <rect x="372" y="3690" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3690" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3710" class="value" >undefined人</text>
-<text x="72" y="3759" class="label" >物种/来源信息不足,16</text>
+<rect x="372" y="3690" width="291.72" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3710" class="value" >18人</text>
+<text x="72" y="3759" class="label" >物种/来源信息不足</text>
 <rect x="372" y="3739" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3739" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3759" class="value" >undefined人</text>
-<text x="72" y="3808" class="label" >时间安排困难,13</text>
+<rect x="372" y="3739" width="259.31" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3759" class="value" >16人</text>
+<text x="72" y="3808" class="label" >时间安排困难</text>
 <rect x="372" y="3788" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3788" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3808" class="value" >undefined人</text>
-<text x="72" y="3857" class="label" >合法合规信息难懂,11</text>
+<rect x="372" y="3788" width="210.69" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3808" class="value" >13人</text>
+<text x="72" y="3857" class="label" >合法合规信息难懂</text>
 <rect x="372" y="3837" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="3837" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="3857" class="value" >undefined人</text>
+<rect x="372" y="3837" width="178.28" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3857" class="value" >11人</text>
 <text x="72" y="3945" class="h3" >信息需求｜假设 n=60</text>
 <text x="72" y="3977" class="muted" >独立多选题情景；不可与SIM主表统计合并</text>
-<text x="72" y="4021" class="label" >基础照护指南,46</text>
+<text x="72" y="4021" class="label" >基础照护指南</text>
 <rect x="372" y="4001" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="4001" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="4021" class="value" >undefined人</text>
-<text x="72" y="4070" class="label" >专科医疗与就医渠道,42</text>
+<rect x="372" y="4001" width="470.00" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4021" class="value" >46人</text>
+<text x="72" y="4070" class="label" >专科医疗与就医渠道</text>
 <rect x="372" y="4050" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="4050" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="4070" class="value" >undefined人</text>
-<text x="72" y="4119" class="label" >环境设备管理,38</text>
+<rect x="372" y="4050" width="429.13" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4070" class="value" >42人</text>
+<text x="72" y="4119" class="label" >环境设备管理</text>
 <rect x="372" y="4099" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="4099" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="4119" class="value" >undefined人</text>
-<text x="72" y="4168" class="label" >来源核验与合法性,35</text>
+<rect x="372" y="4099" width="388.26" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4119" class="value" >38人</text>
+<text x="72" y="4168" class="label" >来源核验与合法性</text>
 <rect x="372" y="4148" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="4148" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="4168" class="value" >undefined人</text>
-<text x="72" y="4217" class="label" >成本预算,31</text>
+<rect x="372" y="4148" width="357.61" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4168" class="value" >35人</text>
+<text x="72" y="4217" class="label" >成本预算</text>
 <rect x="372" y="4197" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="4197" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="4217" class="value" >undefined人</text>
-<text x="72" y="4266" class="label" >物种识别与寿命,28</text>
+<rect x="372" y="4197" width="316.74" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4217" class="value" >31人</text>
+<text x="72" y="4266" class="label" >物种识别与寿命</text>
 <rect x="372" y="4246" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="4246" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="4266" class="value" >undefined人</text>
-<text x="72" y="4315" class="label" >救助转养渠道,22</text>
+<rect x="372" y="4246" width="286.09" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4266" class="value" >28人</text>
+<text x="72" y="4315" class="label" >救助转养渠道</text>
 <rect x="372" y="4295" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
-<rect x="372" y="4295" width="NaN" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
-<text x="860" y="4315" class="value" >undefined人</text>
+<rect x="372" y="4295" width="224.78" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4315" class="value" >22人</text>
 <rect x="72" y="4413" width="1056" height="135" rx="18" fill="#E9F0E9" stroke="none" stroke-width="1"/>
 <text x="104" y="4461" class="h3" >独立假设情景的阅读规则</text>
 <text x="104" y="4495" class="small" >动机/困难分母各为假设n=42；信息需求分母为假设n=60。所有计数仅演示多选题排序图。</text>
