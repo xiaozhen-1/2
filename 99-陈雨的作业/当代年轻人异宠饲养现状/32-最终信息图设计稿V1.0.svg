@@ -1,178 +1,225 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="5300" viewBox="0 0 1200 5300">
 <rect width="1200" height="5300" fill="#F7F8F4"/>
-<style>
-text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#20352A}
-.kicker{font-size:22px;font-weight:700;letter-spacing:3px;fill:#4B785E}
-.title{font-size:58px;font-weight:800}
-.subtitle{font-size:25px;fill:#53645A}
-.h2{font-size:34px;font-weight:800}
-.h3{font-size:26px;font-weight:700}
-.label{font-size:20px}
-.value{font-size:20px;font-weight:700}
-.muted{font-size:18px;fill:#6B796F}
-.small{font-size:17px;fill:#53645A}
-.big{font-size:68px;font-weight:800;fill:#2F6B4B}
-.card{fill:#FFFFFF;stroke:#DDE5DD;stroke-width:2}
-.rule{stroke:#D8E1D8;stroke-width:2}
-</style>
-<text x="72" y="90" class="kicker">COURSE PROJECT · INFOGRAPHIC DESIGN PROTOTYPE</text>
-<text x="72" y="172" class="title">年轻人与异宠</text>
-<text x="72" y="224" class="title">饲养关系与照护议题</text>
-<text x="72" y="270" class="subtitle">情景数据可视化演示｜不是实际调查结果</text>
-<rect x="72" y="315" width="1056" height="112" rx="18" fill="#E9F0E9"/>
-<text x="104" y="360" class="h3">数据声明</text>
-<text x="104" y="395" class="small">所有数字均为人工构造的SIM或独立假设值；仅用于统计流程、图表编码与视觉叙事演示。</text>
+<style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#20352A}.k{font-size:22px;font-weight:700;letter-spacing:3px;fill:#4B785E}.title{font-size:58px;font-weight:800}.sub{font-size:25px;fill:#53645A}.h2{font-size:34px;font-weight:800}.h3{font-size:26px;font-weight:700}.label{font-size:20px}.value{font-size:20px;font-weight:700}.muted{font-size:18px;fill:#6B796F}.small{font-size:17px;fill:#53645A}.big{font-size:68px;font-weight:800;fill:#2F6B4B}.rule{stroke:#D8E1D8;stroke-width:2}</style>
+<text x="72" y="90" class="k" >COURSE PROJECT · INFOGRAPHIC DESIGN PROTOTYPE</text>
+<text x="72" y="172" class="title" >年轻人与异宠</text>
+<text x="72" y="224" class="title" >饲养关系与照护议题</text>
+<text x="72" y="270" class="sub" >情景数据可视化演示｜不是实际调查结果</text>
+<rect x="72" y="315" width="1056" height="112" rx="18" fill="#E9F0E9" stroke="none" stroke-width="1"/>
+<text x="104" y="360" class="h3" >数据声明</text>
+<text x="104" y="395" class="small" >所有数字均为人工构造的SIM或独立假设值；仅用于统计流程、图表编码与视觉叙事演示。</text>
 <line x1="72" y1="470" x2="1128" y2="470" class="rule"/>
-<text x="72" y="535" class="h2">01 / 模拟受访者结构</text>
-<text x="72" y="575" class="muted">SIM主表：60条人工构造记录｜统计单位：模拟受访者</text>
-<rect x="72" y="610" width="320" height="170" rx="18" class="card"/>
-<text x="104" y="680" class="big">60</text><text x="104" y="725" class="h3">模拟受访者</text><text x="104" y="755" class="small">主表记录数 · n=60</text>
-<rect x="420" y="610" width="320" height="170" rx="18" class="card"/>
-<text x="452" y="680" class="big">51</text><text x="452" y="725" class="h3">模拟关系记录</text><text x="452" y="755" class="small">关系表行数 · n=51</text>
-<rect x="768" y="610" width="360" height="170" rx="18" class="card"/>
-<text x="800" y="680" class="big">42</text><text x="800" y="725" class="h3">去重关系受访者</text><text x="800" y="755" class="small">51条关系对应42人</text>
-<text x="72" y="850" class="h3">饲养经历状态｜SIM n=60</text><text x="72" y="971" class="label">当前饲养</text>
-   <rect x="372" y="951" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="951" width="260" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="971" class="value">30人 · 50.0%</text><text x="72" y="1020" class="label">曾经饲养</text>
-   <rect x="372" y="1000" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1000" width="104" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1020" class="value">12人 · 20.0%</text><text x="72" y="1069" class="label">考虑饲养</text>
-   <rect x="372" y="1049" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1049" width="86.6667" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1069" class="value">10人 · 16.7%</text><text x="72" y="1118" class="label">从未考虑</text>
-   <rect x="372" y="1098" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1098" width="69.3333" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1118" class="value">8人 · 13.3%</text><text x="72" y="1206" class="small">当前与曾经饲养共42人；该数字与关系表去重人数相同，但统计来源与口径不同。</text>
+<text x="72" y="535" class="h2" >01 / 模拟受访者结构</text>
+<text x="72" y="575" class="muted" >SIM主表：60条人工构造记录｜统计单位：模拟受访者</text>
+<rect x="72" y="610" width="320" height="170" rx="18" fill="#FFFFFF" stroke="#DDE5DD" stroke-width="2"/>
+<text x="104" y="680" class="big" >60</text>
+<text x="104" y="725" class="h3" >模拟受访者</text>
+<text x="104" y="755" class="small" >主表记录数 · n=60</text>
+<rect x="420" y="610" width="320" height="170" rx="18" fill="#FFFFFF" stroke="#DDE5DD" stroke-width="2"/>
+<text x="452" y="680" class="big" >51</text>
+<text x="452" y="725" class="h3" >模拟关系记录</text>
+<text x="452" y="755" class="small" >关系表行数 · n=51</text>
+<rect x="768" y="610" width="360" height="170" rx="18" fill="#FFFFFF" stroke="#DDE5DD" stroke-width="2"/>
+<text x="800" y="680" class="big" >42</text>
+<text x="800" y="725" class="h3" >去重关系受访者</text>
+<text x="800" y="755" class="small" >51条关系对应42人</text>
+<text x="72" y="850" class="h3" >饲养经历状态｜SIM n=60</text>
+<text x="72" y="971" class="label" >当前饲养</text>
+<rect x="372" y="951" width="520" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="951" width="260" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="910" y="971" class="value" >30人 · 50.0%</text>
+<text x="72" y="1020" class="label" >曾经饲养</text>
+<rect x="372" y="1000" width="520" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="1000" width="104" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="910" y="1020" class="value" >12人 · 20.0%</text>
+<text x="72" y="1069" class="label" >考虑饲养</text>
+<rect x="372" y="1049" width="520" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="1049" width="86.66666666666667" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="910" y="1069" class="value" >10人 · 16.7%</text>
+<text x="72" y="1118" class="label" >从未考虑</text>
+<rect x="372" y="1098" width="520" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="1098" width="69.33333333333333" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="910" y="1118" class="value" >8人 · 13.3%</text>
+<text x="72" y="1206" class="small" >当前与曾经饲养共42人；该数字与关系表去重人数相同，但统计来源与口径不同。</text>
 <line x1="72" y1="1261" x2="1128" y2="1261" class="rule"/>
-<text x="72" y="1326" class="h2">02 / 异宠类别结构</text>
-<text x="72" y="1366" class="muted">SIM关系表：51条记录｜不是51位不同受访者，也不是宠物个体总数</text><text x="72" y="1411" class="h3">关系记录类别分布</text><text x="72" y="1443" class="muted">每条记录代表一条受访者—物种/类别关系；分母 n=51</text><text x="72" y="1487" class="label">鸟类</text>
-   <rect x="372" y="1467" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1467" width="520" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1487" class="value">8条</text><text x="72" y="1536" class="label">啮齿类</text>
-   <rect x="372" y="1516" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1516" width="520" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1536" class="value">8条</text><text x="72" y="1585" class="label">爬行动物</text>
-   <rect x="372" y="1565" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1565" width="455" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1585" class="value">7条</text><text x="72" y="1634" class="label">小型哺乳动物</text>
-   <rect x="372" y="1614" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1614" width="455" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1634" class="value">7条</text><text x="72" y="1683" class="label">节肢动物</text>
-   <rect x="372" y="1663" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1663" width="455" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1683" class="value">7条</text><text x="72" y="1732" class="label">水生动物</text>
-   <rect x="372" y="1712" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1712" width="455" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1732" class="value">7条</text><text x="72" y="1781" class="label">两栖动物</text>
-   <rect x="372" y="1761" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1761" width="455" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1781" class="value">7条</text><text x="72" y="1874" class="small">类别频数接近均衡，来自人工构造的演示数据，不可解释为市场份额或现实偏好。</text>
+<text x="72" y="1326" class="h2" >02 / 异宠类别结构</text>
+<text x="72" y="1366" class="muted" >SIM关系表：51条记录｜不是51位不同受访者，也不是宠物个体总数</text>
+<text x="72" y="1411" class="h3" >关系记录类别分布</text>
+<text x="72" y="1443" class="muted" >每条记录代表一条受访者—物种/类别关系；分母 n=51</text>
+<text x="72" y="1487" class="label" >鸟类</text>
+<rect x="372" y="1467" width="520" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="1467" width="520" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="910" y="1487" class="value" >8条</text>
+<text x="72" y="1536" class="label" >啮齿类</text>
+<rect x="372" y="1516" width="520" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="1516" width="520" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="910" y="1536" class="value" >8条</text>
+<text x="72" y="1585" class="label" >爬行动物</text>
+<rect x="372" y="1565" width="520" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="1565" width="455" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="910" y="1585" class="value" >7条</text>
+<text x="72" y="1634" class="label" >小型哺乳动物</text>
+<rect x="372" y="1614" width="520" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="1614" width="455" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="910" y="1634" class="value" >7条</text>
+<text x="72" y="1683" class="label" >节肢动物</text>
+<rect x="372" y="1663" width="520" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="1663" width="455" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="910" y="1683" class="value" >7条</text>
+<text x="72" y="1732" class="label" >水生动物</text>
+<rect x="372" y="1712" width="520" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="1712" width="455" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="910" y="1732" class="value" >7条</text>
+<text x="72" y="1781" class="label" >两栖动物</text>
+<rect x="372" y="1761" width="520" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="1761" width="455" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="910" y="1781" class="value" >7条</text>
+<text x="72" y="1874" class="small" >类别频数接近均衡，来自人工构造的演示数据，不可解释为市场份额或现实偏好。</text>
 <line x1="72" y1="1929" x2="1128" y2="1929" class="rule"/>
-<text x="72" y="1994" class="h2">03 / 成本变量的区间示例</text>
-<text x="72" y="2034" class="muted">SIM主表 n=60｜区间人数，不代表精确金额或真实消费水平</text><text x="72" y="2079" class="h3">初始投入区间</text><text x="72" y="2111" class="muted">六个区间各10人，均为模拟配置</text><text x="72" y="2155" class="label">500元以下</text>
-   <rect x="372" y="2135" width="430" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="2135" width="430" height="22" rx="11" fill="#3D7657"/>
-   <text x="820" y="2155" class="value">10人</text><text x="72" y="2204" class="label">500—999元</text>
-   <rect x="372" y="2184" width="430" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="2184" width="430" height="22" rx="11" fill="#3D7657"/>
-   <text x="820" y="2204" class="value">10人</text><text x="72" y="2253" class="label">1,000—2,999元</text>
-   <rect x="372" y="2233" width="430" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="2233" width="430" height="22" rx="11" fill="#3D7657"/>
-   <text x="820" y="2253" class="value">10人</text><text x="72" y="2302" class="label">3,000—5,999元</text>
-   <rect x="372" y="2282" width="430" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="2282" width="430" height="22" rx="11" fill="#3D7657"/>
-   <text x="820" y="2302" class="value">10人</text><text x="72" y="2351" class="label">6,000—9,999元</text>
-   <rect x="372" y="2331" width="430" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="2331" width="430" height="22" rx="11" fill="#3D7657"/>
-   <text x="820" y="2351" class="value">10人</text><text x="72" y="2400" class="label">10,000元及以上</text>
-   <rect x="372" y="2380" width="430" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="2380" width="430" height="22" rx="11" fill="#3D7657"/>
-   <text x="820" y="2400" class="value">10人</text><text x="72" y="2485" class="h3">月均支出区间</text><text x="72" y="2517" class="muted">现有模拟表只出现两个区间</text><text x="72" y="2561" class="label">300—499元</text>
-   <rect x="372" y="2541" width="430" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="2541" width="430" height="22" rx="11" fill="#3D7657"/>
-   <text x="820" y="2561" class="value">30人</text><text x="72" y="2610" class="label">2,000元及以上</text>
-   <rect x="372" y="2590" width="430" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="2590" width="430" height="22" rx="11" fill="#3D7657"/>
-   <text x="820" y="2610" class="value">30人</text><text x="72" y="2698" class="small">均匀分配和两档分割是模拟数据的结构性痕迹，不应被叙述为真实消费两极分化。</text>
+<text x="72" y="1994" class="h2" >03 / 成本变量的区间示例</text>
+<text x="72" y="2034" class="muted" >SIM主表 n=60｜区间人数，不代表精确金额或真实消费水平</text>
+<text x="72" y="2079" class="h3" >初始投入区间</text>
+<text x="72" y="2111" class="muted" >六个区间各10人，均为模拟配置</text>
+<text x="72" y="2155" class="label" >500元以下</text>
+<rect x="372" y="2135" width="430" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="2135" width="430" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="820" y="2155" class="value" >10人</text>
+<text x="72" y="2204" class="label" >500—999元</text>
+<rect x="372" y="2184" width="430" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="2184" width="430" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="820" y="2204" class="value" >10人</text>
+<text x="72" y="2253" class="label" >1,000—2,999元</text>
+<rect x="372" y="2233" width="430" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="2233" width="430" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="820" y="2253" class="value" >10人</text>
+<text x="72" y="2302" class="label" >3,000—5,999元</text>
+<rect x="372" y="2282" width="430" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="2282" width="430" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="820" y="2302" class="value" >10人</text>
+<text x="72" y="2351" class="label" >6,000—9,999元</text>
+<rect x="372" y="2331" width="430" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="2331" width="430" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="820" y="2351" class="value" >10人</text>
+<text x="72" y="2400" class="label" >10,000元及以上</text>
+<rect x="372" y="2380" width="430" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="2380" width="430" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="820" y="2400" class="value" >10人</text>
+<text x="72" y="2485" class="h3" >月均支出区间</text>
+<text x="72" y="2517" class="muted" >现有模拟表只出现两个区间</text>
+<text x="72" y="2561" class="label" >300—499元</text>
+<rect x="372" y="2541" width="430" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="2541" width="430" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="820" y="2561" class="value" >30人</text>
+<text x="72" y="2610" class="label" >2,000元及以上</text>
+<rect x="372" y="2590" width="430" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="2590" width="430" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="820" y="2610" class="value" >30人</text>
+<text x="72" y="2698" class="small" >均匀分配和两档分割是模拟数据的结构性痕迹，不应被叙述为真实消费两极分化。</text>
 <line x1="72" y1="2753" x2="1128" y2="2753" class="rule"/>
-<rect x="72" y="2798" width="1056" height="90" rx="14" fill="#F0F2ED"/>
-<text x="100" y="2838" class="h3">统计单位提醒</text>
-<text x="100" y="2868" class="small">受访者级 n=60 ｜ 关系记录级 n=51 ｜ 关系记录去重人数 n=42。不可混用分母。</text>
+<rect x="72" y="2798" width="1056" height="90" rx="14" fill="#F0F2ED" stroke="none" stroke-width="1"/>
+<text x="100" y="2838" class="h3" >统计单位提醒</text>
+<text x="100" y="2868" class="small" >受访者级 n=60 ｜ 关系记录级 n=51 ｜ 关系记录去重人数 n=42。不可混用分母。</text>
 <line x1="72" y1="2928" x2="1128" y2="2928" class="rule"/>
-<text x="72" y="2993" class="h2">04 / 动机、困难与信息需求</text>
-<text x="72" y="3033" class="muted">独立假设情景示例｜人工设定值，不来自18/19号SIM CSV，也不来自真实问卷</text><text x="72" y="3078" class="h3">饲养动机｜假设 n=42</text><text x="72" y="3110" class="muted">多选题；同一对象可选择多项</text><text x="72" y="3154" class="label">好奇与探索</text>
-   <rect x="372" y="3134" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3134" width="470" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3154" class="value">28人</text><text x="72" y="3203" class="label">观赏与审美</text>
-   <rect x="372" y="3183" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3183" width="402.85714285714283" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3203" class="value">24人</text><text x="72" y="3252" class="label">陪伴与情感连接</text>
-   <rect x="372" y="3232" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3232" width="335.7142857142857" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3252" class="value">20人</text><text x="72" y="3301" class="label">观察行为习性</text>
-   <rect x="372" y="3281" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3281" width="302.14285714285717" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3301" class="value">18人</text><text x="72" y="3350" class="label">朋友/社群影响</text>
-   <rect x="372" y="3330" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3330" width="184.64285714285714" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3350" class="value">11人</text><text x="72" y="3399" class="label">救助或保护</text>
-   <rect x="372" y="3379" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3379" width="134.28571428571428" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3399" class="value">8人</text><text x="72" y="3487" class="h3">饲养困难｜假设 n=42</text><text x="72" y="3519" class="muted">多选题；选择率不可相加为100%</text><text x="72" y="3563" class="label">专业医疗资源难寻找</text>
-   <rect x="372" y="3543" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3543" width="470" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3563" class="value">29人</text><text x="72" y="3612" class="label">系统照护知识不足</text>
-   <rect x="372" y="3592" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3592" width="405.17241379310343" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3612" class="value">25人</text><text x="72" y="3661" class="label">设备与日常成本</text>
-   <rect x="372" y="3641" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3641" width="356.55172413793105" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3661" class="value">22人</text><text x="72" y="3710" class="label">环境与空间受限</text>
-   <rect x="372" y="3690" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3690" width="291.7241379310345" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3710" class="value">18人</text><text x="72" y="3759" class="label">物种/来源信息不足</text>
-   <rect x="372" y="3739" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3739" width="259.3103448275862" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3759" class="value">16人</text><text x="72" y="3808" class="label">时间安排困难</text>
-   <rect x="372" y="3788" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3788" width="210.68965517241378" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3808" class="value">13人</text><text x="72" y="3857" class="label">合法合规信息难懂</text>
-   <rect x="372" y="3837" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="3837" width="178.27586206896552" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="3857" class="value">11人</text><text x="72" y="3945" class="h3">信息需求｜假设 n=60</text><text x="72" y="3977" class="muted">独立多选题情景；不可与SIM主表统计合并</text><text x="72" y="4021" class="label">基础照护指南</text>
-   <rect x="372" y="4001" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="4001" width="470" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="4021" class="value">46人</text><text x="72" y="4070" class="label">专科医疗与就医渠道</text>
-   <rect x="372" y="4050" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="4050" width="429.1304347826087" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="4070" class="value">42人</text><text x="72" y="4119" class="label">环境设备管理</text>
-   <rect x="372" y="4099" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="4099" width="388.2608695652174" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="4119" class="value">38人</text><text x="72" y="4168" class="label">来源核验与合法性</text>
-   <rect x="372" y="4148" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="4148" width="357.60869565217394" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="4168" class="value">35人</text><text x="72" y="4217" class="label">成本预算</text>
-   <rect x="372" y="4197" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="4197" width="316.7391304347826" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="4217" class="value">31人</text><text x="72" y="4266" class="label">物种识别与寿命</text>
-   <rect x="372" y="4246" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="4246" width="286.0869565217391" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="4266" class="value">28人</text><text x="72" y="4315" class="label">救助转养渠道</text>
-   <rect x="372" y="4295" width="470" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="4295" width="224.7826086956522" height="22" rx="11" fill="#3D7657"/>
-   <text x="860" y="4315" class="value">22人</text><rect x="72" y="4413" width="1056" height="135" rx="18" fill="#E9F0E9"/>
-<text x="104" y="4461" class="h3">独立假设情景的阅读规则</text>
-<text x="104" y="4495" class="small">动机/困难分母各为假设n=42；信息需求分母为假设n=60。所有计数仅演示多选题排序图。</text>
-<text x="104" y="4525" class="small">不能据此声称真实年轻异宠饲养者的动机、困难或信息需求排名。</text>
+<text x="72" y="2993" class="h2" >04 / 动机、困难与信息需求</text>
+<text x="72" y="3033" class="muted" >独立假设情景示例｜人工设定值，不来自18/19号SIM CSV，也不来自真实问卷</text>
+<text x="72" y="3078" class="h3" >饲养动机｜假设 n=42</text>
+<text x="72" y="3110" class="muted" >多选题；同一对象可选择多项</text>
+<text x="72" y="3154" class="label" >好奇与探索</text>
+<rect x="372" y="3134" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3134" width="470.00" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3154" class="value" >28人</text>
+<text x="72" y="3203" class="label" >观赏与审美</text>
+<rect x="372" y="3183" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3183" width="402.86" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3203" class="value" >24人</text>
+<text x="72" y="3252" class="label" >陪伴与情感连接</text>
+<rect x="372" y="3232" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3232" width="335.71" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3252" class="value" >20人</text>
+<text x="72" y="3301" class="label" >观察行为习性</text>
+<rect x="372" y="3281" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3281" width="302.14" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3301" class="value" >18人</text>
+<text x="72" y="3350" class="label" >朋友/社群影响</text>
+<rect x="372" y="3330" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3330" width="184.64" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3350" class="value" >11人</text>
+<text x="72" y="3399" class="label" >救助或保护</text>
+<rect x="372" y="3379" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3379" width="134.29" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3399" class="value" >8人</text>
+<text x="72" y="3487" class="h3" >饲养困难｜假设 n=42</text>
+<text x="72" y="3519" class="muted" >多选题；选择率不可相加为100%</text>
+<text x="72" y="3563" class="label" >专业医疗资源难寻找</text>
+<rect x="372" y="3543" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3543" width="470.00" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3563" class="value" >29人</text>
+<text x="72" y="3612" class="label" >系统照护知识不足</text>
+<rect x="372" y="3592" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3592" width="405.17" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3612" class="value" >25人</text>
+<text x="72" y="3661" class="label" >设备与日常成本</text>
+<rect x="372" y="3641" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3641" width="356.55" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3661" class="value" >22人</text>
+<text x="72" y="3710" class="label" >环境与空间受限</text>
+<rect x="372" y="3690" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3690" width="291.72" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3710" class="value" >18人</text>
+<text x="72" y="3759" class="label" >物种/来源信息不足</text>
+<rect x="372" y="3739" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3739" width="259.31" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3759" class="value" >16人</text>
+<text x="72" y="3808" class="label" >时间安排困难</text>
+<rect x="372" y="3788" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3788" width="210.69" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3808" class="value" >13人</text>
+<text x="72" y="3857" class="label" >合法合规信息难懂</text>
+<rect x="372" y="3837" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="3837" width="178.28" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="3857" class="value" >11人</text>
+<text x="72" y="3945" class="h3" >信息需求｜假设 n=60</text>
+<text x="72" y="3977" class="muted" >独立多选题情景；不可与SIM主表统计合并</text>
+<text x="72" y="4021" class="label" >基础照护指南</text>
+<rect x="372" y="4001" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="4001" width="470.00" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4021" class="value" >46人</text>
+<text x="72" y="4070" class="label" >专科医疗与就医渠道</text>
+<rect x="372" y="4050" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="4050" width="429.13" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4070" class="value" >42人</text>
+<text x="72" y="4119" class="label" >环境设备管理</text>
+<rect x="372" y="4099" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="4099" width="388.26" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4119" class="value" >38人</text>
+<text x="72" y="4168" class="label" >来源核验与合法性</text>
+<rect x="372" y="4148" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="4148" width="357.61" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4168" class="value" >35人</text>
+<text x="72" y="4217" class="label" >成本预算</text>
+<rect x="372" y="4197" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="4197" width="316.74" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4217" class="value" >31人</text>
+<text x="72" y="4266" class="label" >物种识别与寿命</text>
+<rect x="372" y="4246" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="4246" width="286.09" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4266" class="value" >28人</text>
+<text x="72" y="4315" class="label" >救助转养渠道</text>
+<rect x="372" y="4295" width="470" height="22" rx="11" fill="#E7EEE9" stroke="none" stroke-width="1"/>
+<rect x="372" y="4295" width="224.78" height="22" rx="11" fill="#3D7657" stroke="none" stroke-width="1"/>
+<text x="860" y="4315" class="value" >22人</text>
+<rect x="72" y="4413" width="1056" height="135" rx="18" fill="#E9F0E9" stroke="none" stroke-width="1"/>
+<text x="104" y="4461" class="h3" >独立假设情景的阅读规则</text>
+<text x="104" y="4495" class="small" >动机/困难分母各为假设n=42；信息需求分母为假设n=60。所有计数仅演示多选题排序图。</text>
+<text x="104" y="4525" class="small" >不能据此声称真实年轻异宠饲养者的动机、困难或信息需求排名。</text>
 <line x1="72" y1="4603" x2="1128" y2="4603" class="rule"/>
-<text x="72" y="4668" class="h2">05 / 研究边界与下一步</text>
-<text x="92" y="4728" class="label">• 当前作品是研究方案、模拟分析与信息图设计原型，不是实证调查报告。</text>
-<text x="92" y="4773" class="label">• 医疗可及性字段在SIM主表中无变异，不作为核心发现展示。</text>
-<text x="92" y="4818" class="label">• 真实问卷回收后，需重新清洗、计算、核对分母并替换全部SIM/假设图表。</text>
-<text x="92" y="4863" class="label">• 正式结论必须注明招募方式、样本结构、有效样本量与多选题统计口径。</text>
-<rect x="72" y="4923" width="1056" height="140" rx="18" fill="#203F2E"/>
-<text x="104" y="4973" style="font-size:25px;font-weight:700;fill:#FFFFFF">数据诚实，是信息可视化的第一层视觉编码。</text>
-<text x="104" y="5018" style="font-size:19px;fill:#E7F0E8">SIM演示值与独立假设值分区呈现；不将任何一组数值包装成真实调查发现。</text>
-<text x="72" y="5128" class="muted">课程项目｜版本 1.0｜2026-12-26</text>
+<text x="72" y="4668" class="h2" >05 / 研究边界与下一步</text>
+<text x="92" y="4728" class="label" >• 当前作品是研究方案、模拟分析与信息图设计原型，不是实证调查报告。</text>
+<text x="92" y="4773" class="label" >• 医疗可及性字段在SIM主表中无变异，不作为核心发现展示。</text>
+<text x="92" y="4818" class="label" >• 真实问卷回收后，需重新清洗、计算、核对分母并替换全部SIM/假设图表。</text>
+<text x="92" y="4863" class="label" >• 正式结论必须注明招募方式、样本结构、有效样本量与多选题统计口径。</text>
+<rect x="72" y="4923" width="1056" height="140" rx="18" fill="#203F2E" stroke="none" stroke-width="1"/>
+<text x="104" y="4973" class="h3" style="fill:#FFFFFF">数据诚实，是信息可视化的第一层视觉编码。</text>
+<text x="104" y="5018" class="small" style="fill:#E7F0E8">SIM演示值与独立假设值分区呈现；不将任何一组数值包装成真实调查发现。</text>
+<text x="72" y="5128" class="muted" >课程项目｜版本 1.0｜2026-12-26</text>
 </svg>
