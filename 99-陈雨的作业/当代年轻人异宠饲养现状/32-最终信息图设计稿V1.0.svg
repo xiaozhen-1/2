@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3900" viewBox="0 0 1200 3900">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="5300" viewBox="0 0 1200 5300">
 <rect width="1200" height="3900" fill="#F7F8F4"/>
 <style>
 text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#20352A}
@@ -31,7 +31,7 @@ text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#20352A}
 <text x="452" y="680" class="big">51</text><text x="452" y="725" class="h3">模拟关系记录</text><text x="452" y="755" class="small">关系表行数 · n=51</text>
 <rect x="768" y="610" width="360" height="170" rx="18" class="card"/>
 <text x="800" y="680" class="big">42</text><text x="800" y="725" class="h3">去重关系受访者</text><text x="800" y="755" class="small">51条关系对应42人</text>
-<text x="72" y="850" class="h3">饲养经历状态｜SIM n=60</text><text x="72" y="895" class="h3"></text><text x="72" y="927" class="muted"></text><text x="72" y="971" class="label">当前饲养</text>
+<text x="72" y="850" class="h3">饲养经历状态｜SIM n=60</text><text x="72" y="971" class="label">当前饲养</text>
    <rect x="372" y="951" width="520" height="22" rx="11" fill="#E7EEE9"/>
    <rect x="372" y="951" width="520" height="22" rx="11" fill="#3D7657"/>
    <text x="910" y="971" class="value">30人</text><text x="72" y="1020" class="label">曾经饲养</text>
