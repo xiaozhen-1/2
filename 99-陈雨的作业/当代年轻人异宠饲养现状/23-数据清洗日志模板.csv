@@ -1,0 +1,3 @@
+log_id,data_version,source_file,operation,rule_or_issue,rows_before,rows_affected,rows_after,decision_reason,operator,review_status,created_at
+SIM-LOG-001,SIM_V0.1,18-SIM模拟受访者主表.csv,示例检查,主键唯一性检查,60,0,60,演练示例；真实项目请替换为实际检查结果,AI示例,not_applicable,2026-12-26
+REAL-LOG-001,REAL_V1.1,待填写,待填写,待填写,待填写,待填写,待填写,真实数据清洗时逐条记录，不得复制模拟结果,待填写,pending,待填写
