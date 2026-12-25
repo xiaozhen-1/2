@@ -134,3 +134,7 @@ Gestalt 案例位于 [04-Gestalt格式塔视觉组织原则](../04-Gestalt格式
 - [CASE-T-01｜普里斯特利《人物传记图表》（1765）](CASE-T-01-普里斯特利人物传记图表-正式案例档案.md)：以时间轴和人物生命区间为主编码，分析时间位置、区间长度、分类分栏与历史叙事，并附 Wellcome Collection、University of Oregon、David Rumsey 等来源。
 
 > 该档案是编年型正式案例之一；其他候选案例仍需逐件核对原图、作者、年代、数据结构和出处。
+
+## 十、层级型正式案例档案
+
+- [CASE-H-01｜Johnson 与 Shneiderman 的 Treemap 层级矩形树图（1991）](CASE-H-01-Johnson-Shneiderman-Treemap层级矩形树图-正式案例档案.md)：依据作者机构论文与 University of Maryland HCIL 项目资料，拆解父子包含关系、递归矩形切分、面积/颜色编码、信息架构及应用边界。
