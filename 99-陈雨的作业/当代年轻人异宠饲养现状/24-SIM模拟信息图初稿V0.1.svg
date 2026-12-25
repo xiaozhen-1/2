@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1900" viewBox="0 0 1200 1900">
+<defs><style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&amp;display=swap');
+*{box-sizing:border-box} text{font-family:'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#20312d}
+.kicker{font-size:22px;font-weight:700;letter-spacing:4px;fill:#42665b}.h1{font-size:68px;font-weight:900}.sub{font-size:25px;fill:#52645d}.section{font-size:34px;font-weight:900}.body{font-size:23px}.small{font-size:18px;fill:#61716a}.num{font-size:56px;font-weight:900}.label{font-size:22px;font-weight:700}.white{fill:#fff}.muted{fill:#66756e}
+</style></defs>
+<rect width="1200" height="1900" fill="#f3f1e8"/>
+<rect x="0" y="0" width="1200" height="22" fill="#e26b45"/>
+<text x="80" y="95" class="kicker">FIELD NOTES / SIMULATION STUDY 01</text>
+<text x="80" y="190" class="h1">年轻人与异宠</text>
+<text x="80" y="250" class="h1">一份饲养关系观察练习</text>
+<text x="80" y="305" class="sub">从饲养状态、物种关系，到成本、照护与责任</text>
+<rect x="80" y="350" width="1040" height="82" rx="16" fill="#203d35"/>
+<text x="112" y="402" class="label white">模拟数据演示 · SIM V0.1 · n=60（人工构造，非真实问卷）</text>
+<text x="80" y="500" class="section">01 / 饲养状态：四种不同的关系阶段</text>
+<text x="80" y="545" class="small">以下人数与比例由模拟配额预设，仅验证图表结构，不代表真实人群。</text>
+<text x="90" y="625" class="label">正在饲养</text><rect x="310" y="596" width="590" height="38" rx="9" fill="#dfe2d9"/><rect x="310" y="596" width="590" height="38" rx="9" fill="#e16b45"/><text x="940" y="626" class="label">30人 · 50.0%</text><text x="90" y="707" class="label">曾经饲养</text><rect x="310" y="678" width="590" height="38" rx="9" fill="#dfe2d9"/><rect x="310" y="678" width="236" height="38" rx="9" fill="#e7a64c"/><text x="940" y="708" class="label">12人 · 20.0%</text><text x="90" y="789" class="label">认真考虑过</text><rect x="310" y="760" width="590" height="38" rx="9" fill="#dfe2d9"/><rect x="310" y="760" width="196.66666666666666" height="38" rx="9" fill="#5b8b7a"/><text x="940" y="790" class="label">10人 · 16.7%</text><text x="90" y="871" class="label">从未考虑</text><rect x="310" y="842" width="590" height="38" rx="9" fill="#dfe2d9"/><rect x="310" y="842" width="157.33333333333334" height="38" rx="9" fill="#9ca9a0"/><text x="940" y="872" class="label">8人 · 13.3%</text>
+<line x1="80" y1="955" x2="1120" y2="955" stroke="#d2d6cc" stroke-width="2"/>
+<text x="80" y="1020" class="section">02 / 物种结构：一人可能对应多条关系</text>
+<text x="80" y="1065" class="small">模拟关系表共51条记录；展示关系记录数，不等于独立饲养人数。</text>
+<text x="90" y="1135" class="body">鸟类</text><rect x="350" y="1110" width="500" height="27" rx="7" fill="#dfe2d9"/><rect x="350" y="1110" width="500" height="27" rx="7" fill="#5b8b7a"/><text x="890" y="1135" class="label">8条</text><text x="90" y="1192" class="body">啮齿类</text><rect x="350" y="1167" width="500" height="27" rx="7" fill="#dfe2d9"/><rect x="350" y="1167" width="500" height="27" rx="7" fill="#e7a64c"/><text x="890" y="1192" class="label">8条</text><text x="90" y="1249" class="body">爬行类</text><rect x="350" y="1224" width="500" height="27" rx="7" fill="#dfe2d9"/><rect x="350" y="1224" width="437.5" height="27" rx="7" fill="#5b8b7a"/><text x="890" y="1249" class="label">7条</text><text x="90" y="1306" class="body">水族</text><rect x="350" y="1281" width="500" height="27" rx="7" fill="#dfe2d9"/><rect x="350" y="1281" width="437.5" height="27" rx="7" fill="#e7a64c"/><text x="890" y="1306" class="label">7条</text><text x="90" y="1363" class="body">两栖类</text><rect x="350" y="1338" width="500" height="27" rx="7" fill="#dfe2d9"/><rect x="350" y="1338" width="437.5" height="27" rx="7" fill="#5b8b7a"/><text x="890" y="1363" class="label">7条</text><text x="90" y="1420" class="body">节肢动物</text><rect x="350" y="1395" width="500" height="27" rx="7" fill="#dfe2d9"/><rect x="350" y="1395" width="437.5" height="27" rx="7" fill="#e7a64c"/><text x="890" y="1420" class="label">7条</text><text x="90" y="1477" class="body">其他小型哺乳类</text><rect x="350" y="1452" width="500" height="27" rx="7" fill="#dfe2d9"/><rect x="350" y="1452" width="437.5" height="27" rx="7" fill="#5b8b7a"/><text x="890" y="1477" class="label">7条</text>
+<line x1="80" y1="1545" x2="1120" y2="1545" stroke="#d2d6cc" stroke-width="2"/>
+<text x="80" y="1610" class="section">03 / 下一步真正要回答的问题</text>
+<rect x="80" y="1650" width="320" height="130" rx="16" fill="#e5e9df"/><text x="110" y="1695" class="label">成本与照护</text><text x="110" y="1735" class="small">投入、日常开销、就医可及性</text>
+<rect x="440" y="1650" width="320" height="130" rx="16" fill="#f1e4d2"/><text x="470" y="1695" class="label">来源与认知</text><text x="470" y="1735" class="small">来源核验、寿命与法律认知</text>
+<rect x="800" y="1650" width="320" height="130" rx="16" fill="#e8ddd6"/><text x="830" y="1695" class="label">风险与责任</text><text x="830" y="1735" class="small">逃逸、转养、弃养与生态影响</text>
+<text x="80" y="1835" class="small">研究对象设定：18—35岁，中国大陆。当前画面为模拟数据排版原型。</text>
+<text x="80" y="1870" class="small">正式发布前：替换为真实问卷数据，重新核验分母、比例、类别排序与叙事结论。</text>
+</svg>
