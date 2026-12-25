@@ -33,17 +33,17 @@ text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#20352A}
 <text x="800" y="680" class="big">42</text><text x="800" y="725" class="h3">去重关系受访者</text><text x="800" y="755" class="small">51条关系对应42人</text>
 <text x="72" y="850" class="h3">饲养经历状态｜SIM n=60</text><text x="72" y="971" class="label">当前饲养</text>
    <rect x="372" y="951" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="951" width="520" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="971" class="value">30人</text><text x="72" y="1020" class="label">曾经饲养</text>
+   <rect x="372" y="951" width="260" height="22" rx="11" fill="#3D7657"/>
+   <text x="910" y="971" class="value">30人 · 50.0%</text><text x="72" y="1020" class="label">曾经饲养</text>
    <rect x="372" y="1000" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1000" width="208" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1020" class="value">12人</text><text x="72" y="1069" class="label">考虑饲养</text>
+   <rect x="372" y="1000" width="104" height="22" rx="11" fill="#3D7657"/>
+   <text x="910" y="1020" class="value">12人 · 20.0%</text><text x="72" y="1069" class="label">考虑饲养</text>
    <rect x="372" y="1049" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1049" width="173.33333333333334" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1069" class="value">10人</text><text x="72" y="1118" class="label">从未考虑</text>
+   <rect x="372" y="1049" width="86.6667" height="22" rx="11" fill="#3D7657"/>
+   <text x="910" y="1069" class="value">10人 · 16.7%</text><text x="72" y="1118" class="label">从未考虑</text>
    <rect x="372" y="1098" width="520" height="22" rx="11" fill="#E7EEE9"/>
-   <rect x="372" y="1098" width="138.66666666666666" height="22" rx="11" fill="#3D7657"/>
-   <text x="910" y="1118" class="value">8人</text><text x="72" y="1206" class="small">当前与曾经饲养共42人；该数字与关系表去重人数相同，但统计来源与口径不同。</text>
+   <rect x="372" y="1098" width="69.3333" height="22" rx="11" fill="#3D7657"/>
+   <text x="910" y="1118" class="value">8人 · 13.3%</text><text x="72" y="1206" class="small">当前与曾经饲养共42人；该数字与关系表去重人数相同，但统计来源与口径不同。</text>
 <line x1="72" y1="1261" x2="1128" y2="1261" class="rule"/>
 <text x="72" y="1326" class="h2">02 / 异宠类别结构</text>
 <text x="72" y="1366" class="muted">SIM关系表：51条记录｜不是51位不同受访者，也不是宠物个体总数</text><text x="72" y="1411" class="h3">关系记录类别分布</text><text x="72" y="1443" class="muted">每条记录代表一条受访者—物种/类别关系；分母 n=51</text><text x="72" y="1487" class="label">鸟类</text>
