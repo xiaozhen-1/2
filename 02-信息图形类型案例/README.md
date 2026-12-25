@@ -142,3 +142,9 @@ Gestalt 案例位于 [04-Gestalt格式塔视觉组织原则](../04-Gestalt格式
 ## 十一、编目型正式案例档案
 
 - [CASE-K-01｜门捷列夫 1869 年元素周期表](CASE-K-01-门捷列夫1869年元素周期表-正式案例档案.md)：以编目型为主类型，分析元素条目、分类依据、数值排序、行列位置与未知空位；附 Science History Institute、Royal Society of Chemistry 等历史来源。
+
+## 十二、字母表型正式案例档案
+
+- [CASE-A-01｜Michigan Comnet 按姓氏字母索引目录](CASE-A-01-Michigan-Comnet按姓氏字母索引目录-正式案例档案.md)：以姓氏字母序作为排序键、以字母区间作为导航入口，依据 *Information Architecture for the World Wide Web* 第 3 章 Figure 3.1 建档。原书截图用于证据定位，仓库仅保存分析和来源外链。
+
+**五类基础逻辑正式档案进度：** 编年型、层级型、编目型、字母表型、地理图形型各至少完成 1 份正式案例档案。候选池中其他作品仍需逐件核验，不代表每类原定两例全部完成。
