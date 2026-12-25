@@ -140,16 +140,10 @@ Gestalt 案例位于 [04-Gestalt格式塔视觉组织原则](../04-Gestalt格式
 ## 十、层级型正式案例档案
 
 - [CASE-H-01｜Johnson 与 Shneiderman 的 Treemap 层级矩形树图（1991）](CASE-H-01-Johnson-Shneiderman-Treemap层级矩形树图-正式案例档案.md)：依据作者机构论文与 University of Maryland HCIL 项目资料，拆解父子包含关系、递归矩形切分、面积/颜色编码、信息架构及应用边界。
-- [CASE-H-02｜施莱歇尔印欧语系谱树（1853／1861）](CASE-H-02-施莱歇尔印欧语系谱树-正式案例档案.md)：依据语言学史研究及图表史文献，分析树状分支、谱系层级、模型假设与图形误读边界。
-
-- [CASE-H-02｜施莱歇尔印欧语系谱树（1853／1861）](CASE-H-02-施莱歇尔印欧语系谱树-正式案例档案.md)：依据语言学史研究及图表史文献，分析树状分支、谱系层级、模型假设与图形误读边界。
 
 ## 十一、编目型正式案例档案
 
 - [CASE-K-01｜门捷列夫 1869 年元素周期表](CASE-K-01-门捷列夫1869年元素周期表-正式案例档案.md)：以编目型为主类型，分析元素条目、分类依据、数值排序、行列位置与未知空位；附 Science History Institute、Royal Society of Chemistry 等历史来源。
-- [CASE-K-02｜林奈《自然系统》第十版（1758）](CASE-K-02-林奈自然系统分类目录-正式案例档案.md)：分析自然对象的标准命名、分类条目、层级归属与目录检索；依据 Royal Collection Trust、Biodiversity Heritage Library 与数字扫描本建档。
-
-- [CASE-K-02｜林奈《自然系统》第十版（1758）](CASE-K-02-林奈自然系统分类目录-正式案例档案.md)：分析自然对象的标准命名、分类条目、层级归属与目录检索；依据 Royal Collection Trust、Biodiversity Heritage Library 与数字扫描本建档。
 
 ## 十二、字母表型正式案例档案
 
