@@ -138,3 +138,7 @@ Gestalt 案例位于 [04-Gestalt格式塔视觉组织原则](../04-Gestalt格式
 ## 十、层级型正式案例档案
 
 - [CASE-H-01｜Johnson 与 Shneiderman 的 Treemap 层级矩形树图（1991）](CASE-H-01-Johnson-Shneiderman-Treemap层级矩形树图-正式案例档案.md)：依据作者机构论文与 University of Maryland HCIL 项目资料，拆解父子包含关系、递归矩形切分、面积/颜色编码、信息架构及应用边界。
+
+## 十一、编目型正式案例档案
+
+- [CASE-K-01｜门捷列夫 1869 年元素周期表](CASE-K-01-门捷列夫1869年元素周期表-正式案例档案.md)：以编目型为主类型，分析元素条目、分类依据、数值排序、行列位置与未知空位；附 Science History Institute、Royal Society of Chemistry 等历史来源。
