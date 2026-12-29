@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1800" viewBox="0 0 1200 1800">
+<rect width="1200" height="1800" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#111">
+<text x="70" y="95" font-size="42" font-weight="bold">LOW-FIDELITY WIREFRAME</text>
+<text x="70" y="145" font-size="24">当代年轻人异宠饲养现状｜结构草图（黑白灰）</text>
+<rect x="70" y="190" width="1060" height="180" fill="#eee" stroke="#111" stroke-width="3"/>
+<text x="100" y="260" font-size="36" font-weight="bold">标题 / 一句话命题</text><text x="100" y="315" font-size="23">SIM模拟与独立假设情景演示｜不是实际调查</text>
+<rect x="70" y="410" width="1060" height="250" fill="#fafafa" stroke="#111" stroke-width="3"/>
+<text x="100" y="465" font-size="30" font-weight="bold">01 模拟受访者结构（n=60）</text>
+<g fill="#bbb" stroke="#333" stroke-width="2"><rect x="110" y="505" width="760" height="28"/><rect x="110" y="550" width="520" height="28"/><rect x="110" y="595" width="330" height="28"/></g>
+<rect x="70" y="700" width="1060" height="250" fill="#fafafa" stroke="#111" stroke-width="3"/>
+<text x="100" y="755" font-size="30" font-weight="bold">02 异宠类别结构（关系记录n=51）</text>
+<g fill="#bbb" stroke="#333" stroke-width="2"><rect x="110" y="795" width="700" height="25"/><rect x="110" y="835" width="620" height="25"/><rect x="110" y="875" width="540" height="25"/></g>
+<rect x="70" y="990" width="1060" height="190" fill="#fafafa" stroke="#111" stroke-width="3"/>
+<text x="100" y="1045" font-size="30" font-weight="bold">03 成本变量区间示例</text><text x="100" y="1110" font-size="23">区间呈现｜不推断真实均值</text>
+<rect x="70" y="1220" width="1060" height="300" fill="#eee" stroke="#111" stroke-width="3"/>
+<text x="100" y="1275" font-size="30" font-weight="bold">04 动机 / 困难 / 信息需求</text>
+<text x="100" y="1335" font-size="23">独立假设情景｜分母分别为42 / 42 / 60</text>
+<g fill="#bbb" stroke="#333" stroke-width="2"><rect x="110" y="1380" width="760" height="24"/><rect x="110" y="1420" width="650" height="24"/><rect x="110" y="1460" width="570" height="24"/></g>
+<rect x="70" y="1560" width="1060" height="170" fill="#ddd" stroke="#111" stroke-width="3"/>
+<text x="100" y="1620" font-size="30" font-weight="bold">05 研究边界与下一步</text><text x="100" y="1675" font-size="22">数据限制｜来源声明｜真实数据替换路径</text>
+</g></svg>
